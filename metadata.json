@@ -1,0 +1,6 @@
+{
+  "name": "UBA CLUB — RIT Student Chapter",
+  "description": "Demo website for the Unnat Bharat Abhiyan (UBA) student chapter at Rajalakshmi Institute of Technology, Chennai. Celebrating members and inspiring new students to serve adopted villages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
